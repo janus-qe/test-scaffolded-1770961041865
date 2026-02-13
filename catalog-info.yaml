@@ -1,0 +1,20 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: test-scaffoldedfromlink-1770961041865
+  description: react app using template
+  annotations:
+    github.com/project-slug: janus-qe/test-scaffolded-1770961041865
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/createdAt: 2/13/2026, 5:37:34 AM
+    custom.io/annotation: some-annotation
+    custom.io/other: value
+    backstage.io/template-version: 0.0.1
+  labels:
+    custom: some-label
+    other: test-label
+spec:
+  type: website
+  lifecycle: experimental
+  owner: group:janus-qe/maintainers
+  scaffoldedFrom: template:default/create-react-app-template-with-timestamp-entityref
